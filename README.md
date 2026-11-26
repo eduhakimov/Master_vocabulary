@@ -18,3 +18,7 @@ View your app in AI Studio: https://ai.studio/apps/drive/1SDZ6ilN_b8m4YFsI3ZAgab
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+## Mualliflik huquqi / Copyright
+
+© 2026 Bahtiyorjon Hakimov. Barcha huquqlar himoyalangan. All rights reserved. Batafsil: [LICENSE](LICENSE)
